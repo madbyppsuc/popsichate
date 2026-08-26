@@ -1,0 +1,7 @@
+name = "popsichate"
+main = "worker.js"
+compatibility_date = "2026-08-26"
+
+[[kv_namespaces]]
+binding = "KEYS"
+id = "fda91f94109e4426a9b23ccad7401eef"
